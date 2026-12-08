@@ -1,18 +1,16 @@
 # Distributor
 
+> [!CAUTION]
+> **This repository is sunsetting and will be archived in early 2027.** The code and service are no longer actively maintained and must not be used for new deployments.
+>
+> Modern [C2SP `tlog-witness`](https://c2sp.org/tlog-witness) logs request and distribute witness cosignatures directly in their checkpoints, making a standalone distributor obsolete. For active witnessing, see the **[Witness Network](https://witness-network.org/)** and **[transparency-dev/witness](https://github.com/transparency-dev/witness)**.
+
 [![Go Reference](https://pkg.go.dev/badge/github.com/transparency-dev/distributor.svg)](https://pkg.go.dev/github.com/transparency-dev/distributor)
 [![Go Report Card](https://goreportcard.com/badge/github.com/transparency-dev/distributor)](https://goreportcard.com/report/github.com/transparency-dev/distributor)
 [![OpenSSF Scorecard](https://api.securityscorecards.dev/projects/github.com/transparency-dev/distributor/badge)](https://securityscorecards.dev/viewer/?uri=github.com/transparency-dev/distributor)
 [![Slack Status](https://img.shields.io/badge/Slack-Chat-blue.svg)](https://transparency-dev.slack.com/)
 
 ## Overview
-
-> [!IMPORTANT]
-> The code in this repo, and the service running it, are now deprecated and will not be further maintained.
->
-> The design and implementation of [witnessing for tlogs](https://c2sp.org/tlog-witness) has moved on since
-> the idea behind this repo was conceived. With logs now directly requesting and _distributing_ cosignatures
-> via their published `checkpoint`s, the `distributor` implementation and service have become obsolete.
 
 The distributor is a RESTful service that makes witnessed checkpoints available.
 
